@@ -4,7 +4,7 @@
 
 **ZY RADAR** est un mini-projet réalisé dans le cadre de notre formation en **Génie Informatique Embarquée**.
 
-Ce projet consiste à développer un système de détection d'objets utilisant un capteur ultrasonique monté sur un servomoteur. Le système effectue un balayage angulaire afin de détecter les objets présents dans son environnement et de transmettre les données à une interface graphique développée avec Processing.
+Ce projet consiste à développer un système de détection d'objets utilisant un capteur ultrasonique monté sur un servomoteur. Le système effectue un balayage angulaire, afin de détecter les objets présents dans son environnement et de transmettre les données à une interface graphique développée avec Processing.
 
 L'objectif est de reproduire le principe de fonctionnement d'un radar à travers une visualisation en temps réel.
 
