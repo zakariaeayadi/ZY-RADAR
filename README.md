@@ -58,7 +58,7 @@ Processing reçoit les données transmises par Arduino et les utilise pour affic
 
 ## 🎯 Objectifs pédagogiques
 
-Ce projet nous a permis de mettre en pratique plusieurs notions fondamentales des systèmes embarqués :
+Ce projet nous a permis de mettre en pratique plusieurs notions fondamentales des systèmes embarqués:
 
 - Programmation des microcontrôleurs avec Arduino.
 - Interaction avec des capteurs et des actionneurs.
